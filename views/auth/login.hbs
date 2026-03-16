@@ -1,0 +1,22 @@
+<div class="divauth">
+    <ul class="ulauth">
+        <form action="/auth/login" method="post">
+
+            {{error}}
+
+            <Label class="LabelAuth">Введите ваш nickname</Label>
+            <input type="text" name="nickname" required>
+            {{name}}
+
+            <Label class="LabelAuth">Введите ваш пароль</Label>
+            <input type="password" name="password" required>
+            {{password}}
+
+            <label class="LabelAuth">Введите ваш емаил</label>
+            <input type="email" name="email" required>
+            {{span}}
+
+            <button type="submit" class="buttonAuth">Войти</button>
+        </form>
+    </ul>
+</div>
